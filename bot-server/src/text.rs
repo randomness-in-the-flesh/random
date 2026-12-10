@@ -1,4 +1,4 @@
-pub const MOB_DEATH_TEXT: &[&str] = &[]; //died to a mob/boss
+pub const MOB_DEATH_TEXT: &[&str] = &[""]; //died to a mob/boss
 pub const DRYOUT_DEATH_TEXT: &[&str] = &[]; //died due to wither hunger ect
 pub const SELF_ELIMINATION_DEATH_TEXT: &[&str] = &[]; // jumped off a cliff into lava ect
 pub const OVERKILL_PREFIX_DATA: &[&str] = &[]; // steamrolled in terms of equipment
@@ -9,13 +9,23 @@ pub const GENERIC_SUFFIX_DATA: &[&str] = &["was killed", "was murdered"]; // gen
 pub const AXE_SUFFIX_DATA: &[&str] = &["was beheaded", "was executed"]; // axe kill
 pub const SWORD_SUFFIX_DATA: &[&str] = &["was butchered like a pig", "was quartered"]; // sword kill
 pub const SHOVEL_PICKAXE_AND_HOE_SUFFIX_DATA: &[&str] =
-    &["had their head bashed in", "was beat to death"]; // shovel pickaxe and hoe kill
-pub const SHARP_STICK_SUFFIX_DATA: &[&str] = &["was turned into a kebab", "was run through"]; // kills with spears/tridents
+    &["had their head bashed in", "was beat to death", "was beat with a garden tool", "had his skull caved in"]; // shovel pickaxe and hoe kill
+pub const SHARP_STICK_SUFFIX_DATA: &[&str] = &["was turned into a kebab", "was run through", "was impaled", "was put on the stake for all to see"]; // kills with spears/tridents
 pub const BOW_AND_CROSSBOW_SUFFIX_DATA: &[&str] = &[
     "was shot like a fish in a barrel",
     "was shot like a medival knight",
+    "was domed",
+    "was shown that they could not run"
+];
 ]; // bow/crossbow kill
-pub const MACE_SUFFIX_DATA: &[&str] = &[]; //mace kill
-pub const SPLASH_POTION_SUFFIX_DATA: &[&str] = &[]; // pot kill
+pub const MACE_SUFFIX_DATA: &[&str] = &[
+    "was smashed into bits",
+    "was bounced on like a trampoline",
+    "was mauled"
+]; //mace kill
+pub const SPLASH_POTION_SUFFIX_DATA: &[&str] = &[
+    "died from magical effects",
+    "inhaled death in a bottle",
+]; // pot kill
 
 // suffix and prefix data is stiched together like this "{victim} {prefix} who {suffix} with {weapon}"
