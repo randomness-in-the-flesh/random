@@ -28,5 +28,5 @@ pub const SPLASH_POTION_SUFFIX_DATA: &[&str] = &[
     "inhaled death in a bottle",
 ]; // pot kill
 
-// suffix and prefix data is stiched together like this "{victim} got {prefix}, and {suffix} with {weapon name} by {aggressor}."
+// suffix and prefix data is stiched together like this "{agressor} {prefix} {victim} who {suffix} with a {item_name}."
 // text is stitched together like this: {victim} {text}
